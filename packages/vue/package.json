@@ -41,7 +41,6 @@
     "@vue/eslint-config-typescript": "^14.9.0",
     "bumpp": "^12.3.0",
     "eslint": "^10.15.0",
-    "eslint-plugin-vue": "^10.12.1",
     "oxfmt": "^0.80.0",
     "tsdown": "^0.23.7",
     "typescript": "^6.0.3 || ^7.0.2",
