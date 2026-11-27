@@ -1,0 +1,53 @@
+{
+  "name": "@valibot-i18n/vue",
+  "version": "0.1.0",
+  "description": "Valibot I18n for Vue I18n",
+  "homepage": "https://github.com/asip/valibot-i18n#readme",
+  "bugs": {
+    "url": "https://github.com/asip/valibot-i18n/issues"
+  },
+  "license": "MIT",
+  "author": "Yasumasa Ashida <ys.ashida@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asip/valibot-i18n.git"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "test": "vitest",
+    "typecheck": "tsc --noEmit",
+    "release": "bumpp",
+    "prepublishOnly": "pnpm run build",
+    "lint": "eslint --fix './src/**/*.{js,ts}'",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check"
+  },
+  "dependencies": {
+    "valibot": "^1.5.0",
+    "vue-i18n": "^11.4.24"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.11",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "@vue/eslint-config-typescript": "^14.9.0",
+    "bumpp": "^12.3.0",
+    "eslint": "^10.15.0",
+    "eslint-plugin-vue": "^10.12.1",
+    "oxfmt": "^0.80.0",
+    "tsdown": "^0.23.7",
+    "typescript": "^6.0.3 || ^7.0.2",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  }
+}
