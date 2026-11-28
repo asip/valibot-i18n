@@ -38,7 +38,6 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.11",
-    "@vue/eslint-config-typescript": "^14.9.0",
     "bumpp": "^12.3.0",
     "eslint": "^10.15.0",
     "oxfmt": "^0.80.0",
