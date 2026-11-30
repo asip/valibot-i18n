@@ -29,6 +29,16 @@ export const useValibotI18n = () => {
 }
 ```
 
+## Locales
+
+### JS/TS
+
+https://github.com/asip/valibot-i18n/tree/main/packages/vue/src/locales
+
+### JSON
+
+https://github.com/asip/valibot-i18n/tree/main/packages/vue/src/locales/json
+
 ## App that use Valibot I18n for Vue I18n
 
 <https://github.com/asip/easel-legacy>
