@@ -1,1 +1,1 @@
-export { useValibotConfig } from './use-valibot-config'
+export { useValibotConfig } from './valibot-config'
