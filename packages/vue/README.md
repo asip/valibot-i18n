@@ -28,6 +28,7 @@ export const useValibotI18n = () => {
   })
 }
 ```
+
 ```
 import { useValibotConfig } from '...'
 
