@@ -33,7 +33,7 @@
   },
   "dependencies": {
     "valibot": "^1.6.0",
-    "vue-i18n": "^11.4.25"
+    "vue-i18n": "^11.4.26"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
