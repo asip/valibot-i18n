@@ -33,19 +33,19 @@
   },
   "dependencies": {
     "valibot": "^1.6.0",
-    "vue-i18n": "^11.5.0"
+    "vue-i18n": "^11.5.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.12",
     "bumpp": "^12.3.0",
     "eslint": "^10.17.0",
-    "eslint-plugin-oxlint": "^1.97.0",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "eslint-plugin-oxlint": "^1.98.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "tsdown": "^0.23.10",
     "typescript": "^6.0.3 || ^7.0.2",
-    "typescript-eslint": "^8.75.0",
+    "typescript-eslint": "^8.76.0",
     "vitest": "^5.1.2"
   }
 }
